@@ -23,6 +23,9 @@ pytest = "7.2.2"
 pytest-cov = "4.0.0"
 pytest-xdist = "3.2.1"
 pyproject-pre-commit = "0.0.5"
+# docutils 0.21.post1 is listed on PyPI without metadata (404) and breaks resolution;
+# >=0.21.1 requires Python >=3.9. Remove this pin when Python 3.8 support is dropped.
+docutils = "<0.21"
 
 [build-system]
 requires = ["poetry-core"]
